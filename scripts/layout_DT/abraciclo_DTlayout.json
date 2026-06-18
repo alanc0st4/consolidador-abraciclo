@@ -1,0 +1,11 @@
+{
+    "arquivo": "C:\\Arquivos_abraciclo\\Dezembro\\consolidados-abraciclo\\consolidadosDT.txt",
+    "encoding": "ISO-8859-1",
+    "colunas": [
+        {"nome":"Número da Tabela", "bytes":2, "tipo":"numerico"},
+        {"nome":"Código", "bytes":6, "tipo":"string"},
+        {"nome":"Descrição", "bytes":50, "tipo":"string"},
+        {"nome":"Filler", "bytes":10, "tipo":"string"},
+        {"nome":"UF", "bytes":2, "tipo":"string"}
+    ]
+}
