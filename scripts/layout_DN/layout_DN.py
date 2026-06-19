@@ -14,12 +14,12 @@ def layout_DN(layout,txt_file):
     data = []
     with open(txt_file,'r',encoding="latin-1") as file:
        for line in file:
-          pos = 0 #initial position
+          pos = 0 #posição inicial
           registros = {}
          
           #definindo as colunas (bytes)
           for coluna in layout_DN['colunas']:
-              size = coluna['bytes'] #initial position
+              size = coluna['bytes'] 
 
               #slicing
               valor = line[pos:pos+size].strip()#limpeza de padding com strip()
